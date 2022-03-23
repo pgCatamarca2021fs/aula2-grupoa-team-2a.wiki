@@ -1,1 +1,9 @@
-Welcome to the aula2-grupoa-team-2a wiki!
+INTEGRANTES
+
+Diego Soto
+
+Horacio Hernandez
+
+Fernando Lopez
+
+Mariano Fuentes
