@@ -1,4 +1,4 @@
-### INTEGRANTES
+### Integrantes
 
 Diego Soto
 
