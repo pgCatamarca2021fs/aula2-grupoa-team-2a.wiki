@@ -2,6 +2,7 @@
 ## Sprint 0
 
 Requerimientos
+
 • * En GitHub dentro de PROJECT Crear/Actualizar la descripción y
 el tablero Kanban con el product Backlog - TO-DO In progress y
 Done.
@@ -17,6 +18,7 @@ avances individuales.
 ## Sprint 1
 
 Requerimientos
+
 • Maquetado de frontend con los módulos para las
 secciones
 ● • Página de inicio
@@ -28,6 +30,7 @@ secciones
 ## Sprint 2
 
 Requerimientos
+
 ● Incremento al producto, definición del backend
 • • Registro de usuario
 • • Login de usuario
@@ -40,6 +43,7 @@ Emplear los input type adecuados en cada campo.
 ## Sprint 3
 
 Requerimientos
+
 ● Incremento al producto (front + back integrado)
 • • Validaciones con Angular
 • • Tablero de control (Dashboard) funcional
@@ -48,6 +52,7 @@ Requerimientos
 ## Sprint 4
 
 Requerimientos
+
 • • Funcionalidades completas front/back
 • • Sitio publicado en Servidor Remoto
 • • Actualizado todo el proyecto en GitHub como respaldo
